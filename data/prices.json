@@ -6,7 +6,8 @@
       "state": {
         "on_sale": true,
         "last_success": "2026-12-02T00:27:02Z",
-        "drop_alert_price": 738.65
+        "drop_alert_price": 738.65,
+        "error_issue": 15
       },
       "history": [
         {
